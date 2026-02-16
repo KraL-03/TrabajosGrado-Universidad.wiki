@@ -6,6 +6,6 @@
 | [HU004](HU004) | Registrar avances | Como estudiante quiero poder registrar los avances de mi trabajo de grado para que mi director pueda hacer seguimiento |
 | [HU005](HU005) | Seguimiento trabajo de grado | Como director quiero poder hacer seguimiento a los avances y validar la entrega final del trabajo de grado |
 | [HU006](HU006) | Asignar jurado | Como coordinador quiero poder asignar un jurado para la posterior validación del trabajo de grado |
-| [HU007](HU007) | Validación trabajo de grado | Como jurado quiero poder enviar un concepto y una calificación final al trabajo de grado |
+| [HU007](HU007) | Evaluar trabajo de grado | Como jurado quiero poder enviar un concepto y una calificación final al trabajo de grado |
 | [HU008](HU008) | Estado trabajo de grado | Como estudiante quiero poder consultar en cualquier momento el estado de mi trabajo de grado |
 
